@@ -1,4 +1,5 @@
 * Welcome to the SlideButton wiki!
 *** A Button like the Power Button in iPhones, fully customisable.
 
+[[https://github.com/jobinjohny/SlideButton/blob/master/wiki/slideButton.gif]]
 
